@@ -1,5 +1,5 @@
 [tool]
-id = "io.github.mrrobashcroft.timekeeper"
+id = "com.mrrobashcroft.timekeeper"
 label = "Timekeeper"
 versionCode = 1
 versionName = "1.0.0"
